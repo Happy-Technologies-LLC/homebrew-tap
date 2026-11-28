@@ -1,25 +1,25 @@
 class HappyPlatformMcp < Formula
   desc "happy-platform-mcp composition root and command line: wires the trusted root, services, tools and transports."
   homepage "https://github.com/Happy-Technologies-LLC/happy-platform-mcp"
-  version "7.2.3"
+  version "7.2.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Happy-Technologies-LLC/happy-platform-mcp/releases/download/v7.2.3/happy-platform-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "4cad2c665594218ce62c3fe4c5edc7f45a8508293fa2bedeedb30388938be4fc"
+      url "https://github.com/Happy-Technologies-LLC/happy-platform-mcp/releases/download/v7.2.4/happy-platform-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "0e3b9ff87f2a3caf4b26295acd73b410b2f9fed9d05fd26ff58e37aa8e5730d0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Happy-Technologies-LLC/happy-platform-mcp/releases/download/v7.2.3/happy-platform-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "033a53d2e12954ccb8c94a44debd79786cfec5165e429494df5309fbbe28e264"
+      url "https://github.com/Happy-Technologies-LLC/happy-platform-mcp/releases/download/v7.2.4/happy-platform-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "2a264fb9871cc8ab2185b84f372991711a7589ccc10df69641c17d7f2e6987ae"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Happy-Technologies-LLC/happy-platform-mcp/releases/download/v7.2.3/happy-platform-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7025c2e52d570ff0ca5e26ea413b43271a34d08bb88fa70747091d6b6dc9ec6e"
+      url "https://github.com/Happy-Technologies-LLC/happy-platform-mcp/releases/download/v7.2.4/happy-platform-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3cf2ace8d92e2b1172b609b7a99287feb5d9b169c0a65d816aad7851c45796c8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Happy-Technologies-LLC/happy-platform-mcp/releases/download/v7.2.3/happy-platform-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ac7c6387465a75bedbe4064ed731a2e697500b0e6640dfad082dccfebad58a82"
+      url "https://github.com/Happy-Technologies-LLC/happy-platform-mcp/releases/download/v7.2.4/happy-platform-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "053dc4edf58e43a0bf87ec86bca166e0f46243e6f375afa9de8c8752fb306005"
     end
   end
   license "Apache-2.0"
